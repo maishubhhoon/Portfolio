@@ -225,7 +225,7 @@ export default function AboutSection() {
         </p>
 
         <p className="text-[#9CA3AF] mt-3">
-          Currently Pursuing • Second Year
+          Currently Pursuing • 3rd Year
         </p>
       </div>
 
