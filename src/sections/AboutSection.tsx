@@ -200,6 +200,7 @@ export default function AboutSection() {
 
     <div className="grid md:grid-cols-3 gap-6">
 
+      {/* BTECH */}
       <div
         className="
           bg-[#111]
@@ -212,22 +213,23 @@ export default function AboutSection() {
         "
       >
         <span className="text-sm text-[#9CA3AF]">
-          2009 – 2022
+          2024 – 2028
         </span>
 
         <h4 className="text-xl font-bold text-white mt-3 mb-3">
-          Secondary School (10th)
+          B.Tech Artificial Intelligence
         </h4>
 
         <p className="text-[#D7E2EA]">
-          Bhartiya Krishna Vidya Vihar, Nagpur
+          GH Raisoni College of Engineering & Management, Nagpur
         </p>
 
         <p className="text-[#9CA3AF] mt-3">
-          Percentage: 83.4%
+          Currently Pursuing • Second Year
         </p>
       </div>
 
+      {/* HSC */}
       <div
         className="
           bg-[#111]
@@ -256,6 +258,7 @@ export default function AboutSection() {
         </p>
       </div>
 
+      {/* SSC */}
       <div
         className="
           bg-[#111]
@@ -268,19 +271,19 @@ export default function AboutSection() {
         "
       >
         <span className="text-sm text-[#9CA3AF]">
-          2024 – 2028
+          2009 – 2022
         </span>
 
         <h4 className="text-xl font-bold text-white mt-3 mb-3">
-          B.Tech Artificial Intelligence
+          Secondary School (10th)
         </h4>
 
         <p className="text-[#D7E2EA]">
-          GH Raisoni College of Engineering & Management, Nagpur
+          Bhartiya Krishna Vidya Vihar, Nagpur
         </p>
 
         <p className="text-[#9CA3AF] mt-3">
-          Currently Pursuing • Third Year
+          Percentage: 83.4%
         </p>
       </div>
 
